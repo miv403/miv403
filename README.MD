@@ -3,27 +3,15 @@
 
 miv is a digital persona who has possible binary combinations which is readable as digital image data on [www](https://en.wikipedia.org/wiki/World_Wide_Web).
 
-<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/2-40.gif" height="31">
-<img src="https://web.archive.org/web/20091026160446if_/http://geocities.com/cingular_wireless_q806/eyes.gif">
-<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Cool_003.gif" height="31">
+<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/2-40.gif" height="31"> <img src="https://web.archive.org/web/20091026160446if_/http://geocities.com/cingular_wireless_q806/eyes.gif"> <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Cool_003.gif" height="31">
 
 ### via protocols
 
-<a href="https://www.github.com/miv403.gpg/">
-    <!-- <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/pgp-now.gif" height="30"> -->
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Nuvola_apps_kgpg.png" height="30" width="">
-</a>
-<a href="mailto:miv403@disroot.org">
-    <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/email0.gif" height="30">
-    <!-- <img src="https://web.archive.org/web/20091026135557if_/http://geocities.com/FashionAvenue/Catwalk/2138/email/emailsigm.gif" height="30"> -->
-</a>
-<a href="https://matrix.to/#/@miv403:matrix.org">
-    <img height="30" src="https://raw.githubusercontent.com/miv403/miv403.github.io/main/img/matrix-protocol.gif">
-</a>
+<!-- <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/pgp-now.gif" height="30"> -->
+<!-- <img src="https://web.archive.org/web/20091026135557if_/http://geocities.com/FashionAvenue/Catwalk/2138/email/emailsigm.gif" height="30"> -->
+<a href="https://www.github.com/miv403.gpg/"> <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Nuvola_apps_kgpg.png" height="30" width=""> </a> <a href="mailto:miv403@disroot.org"> <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/email0.gif" height="30"> </a> <a href="https://matrix.to/#/@miv403:matrix.org"> <img height="30" src="https://raw.githubusercontent.com/miv403/miv403.github.io/main/img/matrix-protocol.gif"> </a> <a href="https://defcon.social/@miv403"> <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/main/img/mastodon_button_2.gif"> </a>
+
 <!-- <a href="https://www.fsf.org/facebook"><img src="https://static.fsf.org/nosvn/dislike.svg" height="30" width=""></a> -->
-<a href="https://defcon.social/@miv403">
-    <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/main/img/mastodon_button_2.gif">
-</a>
 
 ### projects
 
@@ -101,9 +89,11 @@ miv403 is a status code for generic [DVD player](https://en.wikipedia.org/wiki/D
 <a href="https://fedoraproject.org/">
     <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/fedora-user.png">
 </a>
+
 <a href="https://kernel.org/">
     <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/linuxuser.png">
 </a>
+
 <a href="https://en.wikipedia.org/wiki/Computer">
     <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Computeruser.png">
 </a>
@@ -114,10 +104,7 @@ miv403 is a status code for generic [DVD player](https://en.wikipedia.org/wiki/D
 </a>
 -->
 
-<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/neovim.gif">
-<img src="https://64.media.tumblr.com/a288995b7aaf13e190779c0e6f08312c/d040b76ad8b44d47-1a/s100x200/c9eaea953e6b9cb64246ede01769e0ae3ad276d2.gif">
-<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/fediverse.gif">
-<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/firefox3.gif">
+<img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/neovim.gif"> <img src="https://64.media.tumblr.com/a288995b7aaf13e190779c0e6f08312c/d040b76ad8b44d47-1a/s100x200/c9eaea953e6b9cb64246ede01769e0ae3ad276d2.gif"> <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/fediverse.gif"> <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/firefox3.gif">
 <!-- <img src="https://64.media.tumblr.com/07992a9e7ce52111182c9c2d737e0ac5/d040b76ad8b44d47-6b/s100x200/f17aeb078f51ce77c09f6f06fb3964225d1bc107.gif"> -->
 
 <img src="https://web.archive.org/web/20090830165704if_/http://geocities.com/alicankeskinkilic/ata-a-aa.gif" height="" width="29">

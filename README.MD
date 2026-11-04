@@ -90,6 +90,7 @@ miv403 is a status code for generic [DVD player](https://en.wikipedia.org/wiki/D
     <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/fedora-user.png">
 </a>
 
+
 <a href="https://kernel.org/">
     <img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/linuxuser.png">
 </a>

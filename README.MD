@@ -24,9 +24,9 @@ miv is a digital persona who has possible binary combinations which is readable 
     <tr>
         <td><b>hybrid repo syncer</b></td>
         <td> a lightweight CLI tool <a href="https://github.com/miv403/hybrid-repo-syncer">to map and sync the
-                directories across repos</a>. it simplifies multi-repository code synchronizazation with respected
+                directories across repos</a>. it simplifies multi-repository code synchronization with respected
             commit history. </td>
-        <td><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Tabler-icons_git-branch.svg" width="130px"> </td>
+        <td><a href="https://github.com/miv403/hybrid-repo-syncer"><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Tabler-icons_git-branch.svg" width="130px"></a></td>
     </tr>
     <tr>
         <td><b>AGV Pathfinder</b></td>
@@ -34,7 +34,7 @@ miv is a digital persona who has possible binary combinations which is readable 
                 href="https://ojs.aaai.org/index.php/AIIDE/article/view/18726">Cooperative A*</a> (<i>CA*</i>) based <a
                 href="https://en.wikipedia.org/wiki/Multi-agent_pathfinding">Multi-Agent Pathfinding</a> (<i>MAPF</i>)
             simulation for one way corridor and dynamic task cases. </td>
-        <td><img src="https://github.com/miv403/miv403.github.io/raw/refs/heads/main/img/mapf-icon.svg" width="130px"></td>
+        <td><a href="https://github.com/miv403/agv-pathfinder"><img src="https://github.com/miv403/miv403.github.io/raw/refs/heads/main/img/mapf-icon.svg" width="130px"></a></td>
     </tr>
     <tr>
         <td><b>C/C++ FCNN Framework</b></td>
@@ -42,34 +42,34 @@ miv is a digital persona who has possible binary combinations which is readable 
                 neural network framework</a> with C++ and qt5. it has functionalities like 2D space classifier and
             regressor. also i have used same framework to develop MNIST Database <a
                 href="https://github.com/miv403/digit-recognition-fcnn">digit recognizer</a>. </td>
-        <td><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/neural-net-icon.svg" width="130px"></td>
+        <td><a href="https://github.com/miv403/fully-connected-neural-network"><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/neural-net-icon.svg" width="130px"></a></td>
     </tr>
     <tr>
         <td><b>MPU9250 Sensor Fusion and Attitude Indicator</b></td>
         <td> this is a <a href="https://github.com/miv403/esp32-mpu9250">project to calibrate and fuse MPU9250 with
                 ESP32</a>. </td>
-        <td><img src="https://github.com/miv403/miv403.github.io/raw/refs/heads/main/img/Yaw_Axis_Corrected.svg" width="130px"> </td>
+        <td><a href="https://github.com/miv403/esp32-mpu9250"><img src="https://github.com/miv403/miv403.github.io/raw/refs/heads/main/img/Yaw_Axis_Corrected.svg" width="130px"></a></td>
     </tr>
     <tr>
         <td><b>Lidar Visualizer</b></td>
         <td> simple point cloud <a href="https://github.com/miv403/lidar-visualizer">visualizer for LD19 Lidar</a>.
         </td>
-        <td><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Polar_coordinate_system_2025.svg" width="130px"></td>
+        <td><a href="https://github.com/miv403/lidar-visualizer"><img src="https://raw.githubusercontent.com/miv403/miv403.github.io/refs/heads/main/img/Polar_coordinate_system_2025.svg" width="130px"></a></td>
     </tr>
     <tr>
         <td><b>STG Live Messenger</b></td>
-        <td> <a href="https://github.com/miv403/stg-live-messenger">local instant messagging application</a> that
+        <td> <a href="https://github.com/miv403/stg-live-messenger">local instant messaging application</a> that
             implements steganography and DES encryption with client-server pattern. it uses <a
                 href="https://en.wikipedia.org/wiki/Bit_numbering#Bit_significance_and_indexing">LSB</a> <a
                 href="https://en.wikipedia.org/wiki/Steganography">steganography</a> to embed password hash to profile
             picture of user. also messages are encrypted with <a
                 href="https://en.wikipedia.org/wiki/Data_Encryption_Standard">DES</a> on <a
                 href="https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#CBC">CBC</a>. </td>
-        <td><img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Steganography.png?_=20171115125539" width="130px"></td>
+        <td><a href="https://github.com/miv403/stg-live-messenger"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Steganography.png?_=20171115125539" width="130px"></a></td>
     </tr>
 </table>
 
-### [about me](https://miv403.github.io/bio.html)
+### [about me](https://miv403.github.io/about.html)
 
 miv403 is a status code for generic [DVD player](https://en.wikipedia.org/wiki/DVD_player) devices.
 
